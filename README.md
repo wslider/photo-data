@@ -1,6 +1,3 @@
-Here’s a clean, professional starter README for **https://github.com/wslider/photo-data**:
-
-```markdown
 # photo-data
 
 Tools and experiments for extracting, analyzing, and visualizing metadata (EXIF) from photos.
